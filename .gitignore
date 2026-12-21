@@ -21,3 +21,6 @@ ansible/instance_ips.json
 # Python generated files
 __pycache__/
 *.pyc
+# AWS CLI installation files
+aws/
+awscliv2.zip
