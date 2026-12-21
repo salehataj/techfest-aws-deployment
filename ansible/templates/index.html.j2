@@ -1,0 +1,327 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta http-equiv="Cache-Control"
+          content="no-cache, no-store, must-revalidate">
+
+    <meta http-equiv="Pragma" content="no-cache">
+
+    <title>FJWU Tech Fest 2026</title>
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #0b1020;
+            color: white;
+            line-height: 1.6;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 22px 8%;
+            background: #101a31;
+            border-bottom: 1px solid #293654;
+        }
+
+        .logo {
+            font-size: 22px;
+            font-weight: bold;
+            color: #8ab4ff;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 25px;
+        }
+
+        .hero {
+            min-height: 520px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 60px 20px;
+            background:
+                radial-gradient(
+                    circle at top right,
+                    #263e80,
+                    transparent 45%
+                ),
+                linear-gradient(135deg, #101a31, #0b1020);
+        }
+
+        .tag {
+            color: #8ab4ff;
+            border: 1px solid #5177c7;
+            border-radius: 30px;
+            padding: 8px 18px;
+            margin-bottom: 25px;
+        }
+
+        h1 {
+            font-size: clamp(42px, 7vw, 75px);
+            margin-bottom: 18px;
+        }
+
+        h1 span {
+            color: #78a8ff;
+        }
+
+        .hero p {
+            max-width: 650px;
+            color: #c4cce0;
+            font-size: 18px;
+            margin-bottom: 30px;
+        }
+
+        .button {
+            display: inline-block;
+            padding: 13px 28px;
+            border-radius: 8px;
+            background: #4b7bec;
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .section {
+            padding: 65px 8%;
+            text-align: center;
+        }
+
+        .section h2 {
+            font-size: 34px;
+            margin-bottom: 15px;
+        }
+
+        .section-intro {
+            color: #aebbd4;
+            margin-bottom: 35px;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns:
+                repeat(auto-fit, minmax(220px, 1fr));
+            gap: 22px;
+        }
+
+        .card {
+            background: #17233e;
+            border: 1px solid #304366;
+            padding: 30px 20px;
+            border-radius: 14px;
+        }
+
+        .card h3 {
+            color: #8ab4ff;
+            margin-bottom: 12px;
+        }
+
+        .card p {
+            color: #bdc8dc;
+        }
+
+        .about {
+            background: #101a31;
+        }
+
+        .server {
+            background: #17233e;
+            border: 1px solid #4b7bec;
+            padding: 28px;
+            margin: 30px auto;
+            max-width: 650px;
+            border-radius: 14px;
+        }
+
+        .server h3 {
+            color: #8ab4ff;
+            margin-bottom: 12px;
+        }
+
+        .server strong {
+            color: #69e6a3;
+            font-size: 24px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            background: #101a31;
+            color: #aebbd4;
+        }
+
+        @media (max-width: 600px) {
+
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav a {
+                margin: 0 7px;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <header>
+
+        <div class="logo">
+            FJWU TECH FEST
+        </div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#events">Events</a>
+            <a href="#about">About</a>
+        </nav>
+
+    </header>
+
+
+    <section class="hero" id="home">
+
+        <div class="tag">
+            TECHNOLOGY • INNOVATION • CREATIVITY
+        </div>
+
+        <h1>
+            TECH <span>FEST 2026</span>
+        </h1>
+
+        <p>
+            Welcome to the annual technology festival
+            of Fatima Jinnah Women University.
+            Discover innovation, explore technology
+            and connect with creative minds.
+        </p>
+
+        <a href="#events" class="button">
+            Explore Events
+        </a>
+
+    </section>
+
+
+    <section class="section" id="events">
+
+        <h2>Explore Our Events</h2>
+
+        <p class="section-intro">
+            Discover exciting opportunities to learn,
+            create and compete.
+        </p>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>AI & Innovation</h3>
+
+                <p>
+                    Explore artificial intelligence,
+                    machine learning and emerging technologies.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Web Development</h3>
+
+                <p>
+                    Showcase creative websites,
+                    applications and digital solutions.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Technology Expo</h3>
+
+                <p>
+                    Discover innovative projects
+                    and creative student ideas.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Tech Competition</h3>
+
+                <p>
+                    Participate in exciting challenges
+                    and demonstrate your technical skills.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <section class="section about" id="about">
+
+        <h2>About Tech Fest</h2>
+
+        <p class="section-intro">
+            A platform for students to collaborate,
+            innovate and celebrate technology.
+        </p>
+
+        <div class="server">
+
+            <h3>Deployment Information</h3>
+
+            <p>
+                This website is deployed automatically
+                using Terraform and Ansible on AWS.
+            </p>
+
+            <p style="margin-top: 18px;">
+                Serving Server:
+            </p>
+
+            <strong>{{ inventory_hostname }}</strong>
+
+            <p style="margin-top: 12px;">
+                Actual EC2 hostname:
+                {{ ansible_hostname }}
+            </p>
+
+            <p style="margin-top: 12px;">
+                Deployment: Automated using Ansible
+            </p>
+
+        </div>
+    </section>
+    <footer>
+        <p>
+            © 2026 Fatima Jinnah Women University
+        </p>
+        <p>
+            Tech Fest - Powered by AWS Cloud Infrastructure
+        </p>
+    </footer>
+</body>
+</html>
